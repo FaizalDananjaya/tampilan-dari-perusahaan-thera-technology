@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Pengembangan Perangkat Lunak",
+    "description": "Kami mengembangkan aplikasi kustom yang sesuai dengan kebutuhan bisnis Anda.",
+    "icon": "fas fa-code",
+    "color": "text-success"
+  },
+  {
+    "id": 2,
+    "title": "Solusi Berbasis Cloud",
+    "description": "Implementasi solusi cloud yang skalabel dan aman untuk operasi bisnis Anda.",
+    "icon": "fas fa-cloud",
+    "color": "text-info"
+  },
+  {
+    "id": 3,
+    "title": "IT Konsultan",
+    "description": "Konsultasi ahli untuk strategi IT dan transformasi digital perusahaan Anda.",
+    "icon": "fas fa-users",
+    "color": "text-warning"
+  },
+  {
+    "id": 4,
+    "title": "Keamanan Siber",
+    "description": "Solusi keamanan siber komprehensif untuk melindungi data bisnis Anda dari ancaman digital.",
+    "icon": "fas fa-shield-alt",
+    "color": "text-danger"
+  },
+  {
+    "id": 5,
+    "title": "Analisis Data",
+    "description": "Layanan analisis data dan business intelligence untuk pengambilan keputusan yang lebih baik.",
+    "icon": "fas fa-chart-bar",
+    "color": "text-primary"
+  },
+  {
+    "id": 6,
+    "title": "Pengembangan Aplikasi Mobile",
+    "description": "Pembuatan aplikasi mobile native dan cross-platform untuk berbagai platform OS.",
+    "icon": "fas fa-mobile-alt",
+    "color": "text-secondary"
+  }
+]

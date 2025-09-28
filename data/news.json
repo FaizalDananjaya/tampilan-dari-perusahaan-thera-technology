@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "title": "Thera Technology Raih Penghargaan Inovasi Teknologi 2023",
+    "excerpt": "Perusahaan kami dianugerahi award untuk kontribusi dalam transformasi digital.",
+    "image": "https://via.placeholder.com/400x250?text=Award+2023",
+    "date": "2023-11-01",
+    "author": "Tim PR Thera",
+    "category": "Perusahaan"
+  },
+  {
+    "id": 2,
+    "title": "Peluncuran Layanan Keamanan Siber Baru",
+    "excerpt": "Pengumuman resmi peluncuran solusi cybersecurity terbaru kami.",
+    "image": "https://via.placeholder.com/400x250?text=Keamanan+Baru",
+    "date": "2023-11-04",
+    "author": "Departemen IT",
+    "category": "Produk"
+  },
+  {
+    "id": 3,
+    "title": "Kolaborasi dengan Bank Nasional",
+    "excerpt": "Kemitraan strategis untuk pengembangan aplikasi mobile banking.",
+    "image": "https://via.placeholder.com/400x250?text=Kolaborasi+Bank",
+    "date": "2023-11-07",
+    "author": "Manajemen",
+    "category": "Kemitraan"
+  },
+  {
+    "id": 4,
+    "title": "Workshop Cloud Computing Gratis",
+    "excerpt": "Undangan workshop gratis tentang migrasi ke cloud untuk UKM.",
+    "image": "https://via.placeholder.com/400x250?text=Workshop+Cloud",
+    "date": "2023-11-10",
+    "author": "Event Team",
+    "category": "Event"
+  },
+  {
+    "id": 5,
+    "title": "Update Sistem HRIS Versi 2.0",
+    "excerpt": "Peningkatan fitur payroll dan rekrutmen di platform HR kami.",
+    "image": "https://via.placeholder.com/400x250?text=HRIS+2.0",
+    "date": "2023-11-13",
+    "author": "Produk Team",
+    "category": "Update"
+  },
+  {
+    "id": 6,
+    "title": "Rekrutmen Talenta IT Baru",
+    "excerpt": "Lowongan pekerjaan untuk developer, analyst, dan konsultan IT.",
+    "image": "https://via.placeholder.com/400x250?text=Rekrutmen",
+    "date": "2023-11-16",
+    "author": "HR Department",
+    "category": "Karir"
+  },
+  {
+    "id": 7,
+    "title": "Sukses Implementasi ERP di Manufaktur",
+    "excerpt": "Kasus sukses penerapan sistem ERP di klien industri manufaktur.",
+    "image": "https://via.placeholder.com/400x250?text=ERP+Sukses",
+    "date": "2023-11-19",
+    "author": "Client Success",
+    "category": "Kasus"
+  },
+  {
+    "id": 8,
+    "title": "Partisipasi di Tech Expo Jakarta",
+    "excerpt": "Thera Technology hadir di pameran teknologi terbesar di Jakarta.",
+    "image": "https://via.placeholder.com/400x250?text=Tech+Expo",
+    "date": "2023-11-23",
+    "author": "Marketing",
+    "category": "Event"
+  },
+  {
+    "id": 9,
+    "title": "Integrasi AI di Layanan Konsultan",
+    "excerpt": "Pengenalan AI dalam konsultasi IT untuk efisiensi lebih tinggi.",
+    "image": "https://via.placeholder.com/400x250?text=AI+Integrasi",
+    "date": "2023-11-26",
+    "author": "R&D Team",
+    "category": "Inovasi"
+  },
+  {
+    "id": 10,
+    "title": "Laporan Tahunan 2023 Dirilis",
+    "excerpt": "Ringkasan pencapaian dan rencana strategis Thera Technology tahun ini.",
+    "image": "https://via.placeholder.com/400x250?text=Laporan+2023",
+    "date": "2023-11-29",
+    "author": "CEO Office",
+    "category": "Laporan"
+  },
+  {
+    "id": 11,
+    "title": "Pelatihan Internal DevOps",
+    "excerpt": "Program pelatihan DevOps untuk tim development internal.",
+    "image": "https://via.placeholder.com/400x250?text=DevOps+Training",
+    "date": "2023-12-03",
+    "author": "Training Team",
+    "category": "Internal"
+  },
+  {
+    "id": 12,
+    "title": "Ekspansi ke Pasar ASEAN",
+    "excerpt": "Rencana ekspansi layanan ke negara-negara ASEAN.",
+    "image": "https://via.placeholder.com/400x250?text=Ekspansi+ASEAN",
+    "date": "2023-12-06",
+    "author": "Business Development",
+    "category": "Ekspansi"
+  },
+  {
+    "id": 13,
+    "title": "Sertifikasi ISO 27001 Diperoleh",
+    "excerpt": "Thera Technology resmi bersertifikat manajemen keamanan informasi.",
+    "image": "https://via.placeholder.com/400x250?text=ISO+27001",
+    "date": "2023-12-09",
+    "author": "Compliance",
+    "category": "Sertifikasi"
+  },
+  {
+    "id": 14,
+    "title": "Webinar Analisis Data Gratis",
+    "excerpt": "Daftar webinar tentang tools analisis data modern.",
+    "image": "https://via.placeholder.com/400x250?text=Webinar+Data",
+    "date": "2023-12-12",
+    "author": "Event Team",
+    "category": "Event"
+  },
+  {
+    "id": 15,
+    "title": "Upgrade Infrastruktur Cloud",
+    "excerpt": "Peningkatan kapasitas cloud untuk mendukung lebih banyak klien.",
+    "image": "https://via.placeholder.com/400x250?text=Cloud+Upgrade",
+    "date": "2023-12-15",
+    "author": "Infrastructure",
+    "category": "Teknis"
+  },
+  {
+    "id": 16,
+    "title": "Kolaborasi dengan Universitas",
+    "excerpt": "Program magang dan riset bersama universitas top Indonesia.",
+    "image": "https://via.placeholder.com/400x250?text=Univ+Kolaborasi",
+    "date": "2023-12-18",
+    "author": "Academic Partnership",
+    "category": "Pendidikan"
+  },
+  {
+    "id": 17,
+    "title": "Pencapaian Revenue Tahun Ini",
+    "excerpt": "Laporan keuangan menunjukkan pertumbuhan 150% year-over-year.",
+    "image": "https://via.placeholder.com/400x250?text=Revenue+Growth",
+    "date": "2023-12-21",
+    "author": "Finance Team",
+    "category": "Keuangan"
+  },
+  {
+    "id": 18,
+    "title": "Peluncuran Produk Baru: AI Assistant",
+    "excerpt": "Pengumuman AI assistant untuk otomatisasi bisnis proses.",
+    "image": "https://via.placeholder.com/400x250?text=AI+Assistant",
+    "date": "2023-12-24",
+    "author": "Product Launch",
+    "category": "Produk"
+  },
+  {
+    "id": 19,
+    "title": "Tim Thera Juara Hackathon",
+    "excerpt": "Prestasi tim developer memenangkan kompetisi hackathon nasional.",
+    "image": "https://via.placeholder.com/400x250?text=Hackathon+Win",
+    "date": "2023-12-27",
+    "author": "Community",
+    "category": "Prestasi"
+  },
+  {
+    "id": 20,
+    "title": "Rencana CSR 2024",
+    "excerpt": "Program tanggung jawab sosial perusahaan untuk tahun mendatang.",
+    "image": "https://via.placeholder.com/400x250?text=CSR+2024",
+    "date": "2023-12-30",
+    "author": "CSR Committee",
+    "category": "CSR"
+  },
+  {
+    "id": 21,
+    "title": "Update Keamanan Sistem",
+    "excerpt": "Peningkatan protokol keamanan untuk semua layanan cloud.",
+    "image": "https://via.placeholder.com/400x250?text=Security+Update",
+    "date": "2024-01-03",
+    "author": "Security Team",
+    "category": "Update"
+  }
+]

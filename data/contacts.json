@@ -1,0 +1,54 @@
+{
+  "dummy_contacts": [
+    {
+      "alamat": "Jl. Sudirman Jaya No. 78, Setiabudi, Jakarta Selatan, DKI Jakarta 12910",
+      "hp": "+628117459038",
+      "email": "info@techsolutions.id"
+    },
+    {
+      "alamat": "Jl. Thamrin Utara No. 23, Menteng, Jakarta Pusat, DKI Jakarta 10310",
+      "hp": "+628129305647",
+      "email": "support@digitalhub.co"
+    },
+    {
+      "alamat": "Jl. Gatot Subroto Timur No. 56, Kuningan, Jakarta Selatan, DKI Jakarta 12950",
+      "hp": "+628136784920",
+      "email": "hello@innovatejakarta.com"
+    },
+    {
+      "alamat": "Jl. Rasuna Said No. 12, Karet Kuningan, Jakarta Selatan, DKI Jakarta 12940",
+      "hp": "+628215907346",
+      "email": "contact@webdevteam.net"
+    },
+    {
+      "alamat": "Jl. MH Thamrin No. 89, Gondangdia, Jakarta Pusat, DKI Jakarta 10230",
+      "hp": "+628528403719",
+      "email": "team@cloudjakarta.org"
+    },
+    {
+      "alamat": "Jl. Suryo No. 34, Tanah Abang, Jakarta Pusat, DKI Jakarta 10270",
+      "hp": "+628538276054",
+      "email": "inquiry@itconsult.id"
+    },
+    {
+      "alamat": "Jl. Palmerah Barat No. 67, Palmerah, Jakarta Barat, DKI Jakarta 11480",
+      "hp": "+628967431205",
+      "email": "office@softwarelab.co.id"
+    },
+    {
+      "alamat": "Jl. Diponegoro No. 45, Menteng, Jakarta Pusat, DKI Jakarta 10310",
+      "hp": "+628977304819",
+      "email": "connect@digitalworks.test"
+    },
+    {
+      "alamat": "Jl. Kebon Sirih No. 91, Menteng, Jakarta Pusat, DKI Jakarta 10340",
+      "hp": "+628987650412",
+      "email": "support@techindonesia.net"
+    },
+    {
+      "alamat": "Jl. Cikini Raya No. 28, Cikini, Jakarta Pusat, DKI Jakarta 10330",
+      "hp": "+628997203586",
+      "email": "info@jakartatechhub.com"
+    }
+  ]
+}

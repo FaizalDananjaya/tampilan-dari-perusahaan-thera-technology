@@ -1,0 +1,44 @@
+{
+    "5c9c2c2eb6fc0d68117af934d7546b1a548f12811ee84facc63395c55aa8dedb": {
+        "id": "admin",
+        "role": "admin",
+        "username": "admin"
+    },
+    "043b7d68f98d462cbfd2f0511da39151401ed5f14994d6bea9db17080f4ebb0e": {
+        "id": 1,
+        "username": "user1",
+        "password": "user123",
+        "role": "user",
+        "email": "user1@example.com",
+        "profile": {
+            "name": "User One",
+            "phone": "+62 81234567890"
+        }
+    },
+    "894dd88136d94225a68226d5d4a46b8d96d1c69ce844e31ea47684677a7419fe": {
+        "id": 1,
+        "username": "user1",
+        "password": "user123",
+        "role": "user",
+        "email": "user1@gmail.com",
+        "profile": {
+            "name": "User One",
+            "phone": "+62 21 1234567"
+        }
+    },
+    "ab35c3b57dd2149de1741809aab6a0375b21503b9432443054a252f98f668145": {
+        "id": "admin",
+        "role": "admin",
+        "username": "admin"
+    },
+    "56b1319a4198ae966d308dfebc3b36be9a00f47570a7fd768619f0f4ed0a347d": {
+        "id": "admin",
+        "role": "admin",
+        "username": "admin"
+    },
+    "0f405294c2fdace3df88a182fd17ae9e6efd63bc360ebecdcab8343843745312": {
+        "id": "admin",
+        "role": "admin",
+        "username": "admin"
+    }
+}

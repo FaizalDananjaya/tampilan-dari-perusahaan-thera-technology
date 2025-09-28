@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "title": "Transformasi Digital di Era AI",
+    "excerpt": "Bagaimana kecerdasan buatan merevolusi strategi bisnis modern.",
+    "image": "https://via.placeholder.com/400x250?text=AI+Transformasi",
+    "date": "2023-11-01",
+    "author": "Dr. Andi Wijaya",
+    "category": "Teknologi"
+  },
+  {
+    "id": 2,
+    "title": "Keamanan Siber: Ancaman dan Solusi",
+    "excerpt": "Mengenal risiko keamanan digital dan cara melindungi data perusahaan.",
+    "image": "https://via.placeholder.com/400x250?text=Keamanan+Siber",
+    "date": "2023-11-05",
+    "author": "Siti Nurhaliza",
+    "category": "Keamanan"
+  },
+  {
+    "id": 3,
+    "title": "Cloud Computing untuk UKM",
+    "excerpt": "Manfaat cloud untuk usaha kecil menengah dalam meningkatkan efisiensi.",
+    "image": "https://via.placeholder.com/400x250?text=Cloud+UKM",
+    "date": "2023-11-08",
+    "author": "Budi Santoso",
+    "category": "Cloud"
+  },
+  {
+    "id": 4,
+    "title": "Pengembangan Aplikasi Mobile Terbaru",
+    "excerpt": "Tren terbaru dalam pengembangan app mobile dengan Flutter dan React Native.",
+    "image": "https://via.placeholder.com/400x250?text=Mobile+Dev",
+    "date": "2023-11-12",
+    "author": "Rina Putri",
+    "category": "Mobile"
+  },
+  {
+    "id": 5,
+    "title": "Analisis Data dengan Python",
+    "excerpt": "Panduan lengkap menggunakan Python untuk business intelligence.",
+    "image": "https://via.placeholder.com/400x250?text=Python+Data",
+    "date": "2023-11-15",
+    "author": "Agus Rahman",
+    "category": "Data"
+  },
+  {
+    "id": 6,
+    "title": "Strategi IT untuk Startup",
+    "excerpt": "Tips membangun infrastruktur IT yang scalable untuk startup.",
+    "image": "https://via.placeholder.com/400x250?text=IT+Startup",
+    "date": "2023-11-18",
+    "author": "Lina Sari",
+    "category": "Startup"
+  },
+  {
+    "id": 7,
+    "title": "IoT dalam Industri Manufaktur",
+    "excerpt": "Revolusi Industri 4.0 dengan Internet of Things.",
+    "image": "https://via.placeholder.com/400x250?text=IoT+Manufaktur",
+    "date": "2023-11-22",
+    "author": "Hendra Kurnia",
+    "category": "IoT"
+  },
+  {
+    "id": 8,
+    "title": "Desain UX/UI Modern",
+    "excerpt": "Prinsip desain user experience untuk aplikasi digital.",
+    "image": "https://via.placeholder.com/400x250?text=UX+UI",
+    "date": "2023-11-25",
+    "author": "Maya Dewi",
+    "category": "Design"
+  },
+  {
+    "id": 9,
+    "title": "Blockchain untuk Bisnis",
+    "excerpt": "Aplikasi blockchain di luar cryptocurrency untuk supply chain.",
+    "image": "https://via.placeholder.com/400x250?text=Blockchain",
+    "date": "2023-11-28",
+    "author": "Tono Suparman",
+    "category": "Blockchain"
+  },
+  {
+    "id": 10,
+    "title": "DevOps Best Practices",
+    "excerpt": "Menerapkan DevOps untuk kolaborasi tim development dan operations.",
+    "image": "https://via.placeholder.com/400x250?text=DevOps",
+    "date": "2023-12-02",
+    "author": "Dewi Lestari",
+    "category": "DevOps"
+  },
+  {
+    "id": 11,
+    "title": "Machine Learning untuk Prediksi",
+    "excerpt": "Menggunakan ML untuk forecasting penjualan dan tren pasar.",
+    "image": "https://via.placeholder.com/400x250?text=ML+Prediksi",
+    "date": "2023-12-05",
+    "author": "Rudi Hartono",
+    "category": "AI"
+  },
+  {
+    "id": 12,
+    "title": "Cybersecurity Trends 2024",
+    "excerpt": "Prediksi tren keamanan siber tahun depan dan persiapan bisnis.",
+    "image": "https://via.placeholder.com/400x250?text=Cyber+2024",
+    "date": "2023-12-08",
+    "author": "Sari Indah",
+    "category": "Keamanan"
+  },
+  {
+    "id": 13,
+    "title": "Microservices Architecture",
+    "excerpt": "Migrasi dari monolith ke microservices untuk skalabilitas.",
+    "image": "https://via.placeholder.com/400x250?text=Microservices",
+    "date": "2023-12-11",
+    "author": "Bambang Yudi",
+    "category": "Architecture"
+  },
+  {
+    "id": 14,
+    "title": "Big Data Processing",
+    "excerpt": "Tools dan teknik untuk mengelola data besar di enterprise.",
+    "image": "https://via.placeholder.com/400x250?text=Big+Data",
+    "date": "2023-12-14",
+    "author": "Nita Kusuma",
+    "category": "Data"
+  },
+  {
+    "id": 15,
+    "title": "Agile Methodology in IT",
+    "excerpt": "Menerapkan Agile dan Scrum untuk proyek software development.",
+    "image": "https://via.placeholder.com/400x250?text=Agile",
+    "date": "2023-12-17",
+    "author": "Joko Widodo",
+    "category": "Methodology"
+  },
+  {
+    "id": 16,
+    "title": "API Development Best Practices",
+    "excerpt": "Membangun RESTful API yang aman dan efisien.",
+    "image": "https://via.placeholder.com/400x250?text=API+Best",
+    "date": "2023-12-20",
+    "author": "Fitri Ani",
+    "category": "API"
+  },
+  {
+    "id": 17,
+    "title": "Quantum Computing: Masa Depan Teknologi",
+    "excerpt": "Eksplorasi potensi quantum computing dalam pemecahan masalah kompleks.",
+    "image": "https://via.placeholder.com/400x250?text=Quantum+Computing",
+    "date": "2023-12-23",
+    "author": "Prof. Surya",
+    "category": "Emerging Tech"
+  },
+  {
+    "id": 18,
+    "title": "Sustainable IT Practices",
+    "excerpt": "Cara menerapkan praktik IT yang ramah lingkungan di perusahaan.",
+    "image": "https://via.placeholder.com/400x250?text=Sustainable+IT",
+    "date": "2023-12-26",
+    "author": "Eco Tech Team",
+    "category": "Sustainability"
+  },
+  {
+    "id": 19,
+    "title": "VR/AR in Business Training",
+    "excerpt": "Pemanfaatan virtual dan augmented reality untuk pelatihan karyawan.",
+    "image": "https://via.placeholder.com/400x250?text=VR+AR+Training",
+    "date": "2023-12-29",
+    "author": "Immersive Tech",
+    "category": "VR/AR"
+  },
+  {
+    "id": 20,
+    "title": "Edge Computing Advantages",
+    "excerpt": "Manfaat edge computing untuk latency rendah dan keamanan data.",
+    "image": "https://via.placeholder.com/400x250?text=Edge+Computing",
+    "date": "2024-01-02",
+    "author": "Network Expert",
+    "category": "Computing"
+  },
+  {
+    "id": 21,
+    "title": "Ethical AI Development",
+    "excerpt": "Prinsip etika dalam pengembangan kecerdasan buatan.",
+    "image": "https://via.placeholder.com/400x250?text=Ethical+AI",
+    "date": "2024-01-05",
+    "author": "Ethics Committee",
+    "category": "AI Ethics"
+  }
+]

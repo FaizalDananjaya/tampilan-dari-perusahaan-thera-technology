@@ -1,0 +1,31 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin"
+  },
+  "users": [
+    {
+      "id": 1,
+      "username": "user1",
+      "password": "user123",
+      "role": "user",
+      "email": "user1@gmail.com",
+      "profile": {
+        "name": "User One",
+        "phone": "+628117459038"
+      }
+    },
+    {
+      "id": 2,
+      "username": "user2",
+      "password": "user456",
+      "role": "user",
+      "email": "user2@gmail.com",
+      "profile": {
+        "name": "User Two",
+        "phone": "+628129305647"
+      }
+    }
+  ]
+}
